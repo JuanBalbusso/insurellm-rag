@@ -1,0 +1,16 @@
+[project]
+name = "insurellm-rag"
+version = "1.0.0"
+description = "RAG-powered knowledge worker for InsureLLM — with query expansion, reranking, and self-evaluation"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0.0",
+    "chromadb>=1.1.0",
+    "litellm>=1.77.0",
+    "pydantic>=2.0.0",
+    "gradio>=5.0.0,<6.0",
+    "python-dotenv>=1.0.0",
+    "tqdm>=4.66.0",
+    "tenacity>=8.0.0",
+    "pandas>=2.0.0",
+]
